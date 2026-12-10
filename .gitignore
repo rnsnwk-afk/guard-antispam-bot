@@ -1,0 +1,10 @@
+.env
+*.db
+*.db-*
+*.session
+*.session-journal
+.sessions/
+.bot_username
+.test_group
+__pycache__/
+bot.log
