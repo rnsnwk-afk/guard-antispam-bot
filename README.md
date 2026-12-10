@@ -95,3 +95,7 @@ bot/
   db.py               SQLite: группы, участники, капчи, события
   texts.py, keyboards.py, ui.py  HTML-тексты, кнопки, премиум-эмодзи
 ```
+
+---
+
+<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
