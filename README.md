@@ -1,22 +1,26 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Guard — Защита чатов от спама">
+  </picture>
+</p>
 
-# Guard
+<p align="center">
+  <a href="https://t.me/GroupGuardDemo1730bot"><img src="docs/readme/demo-blue.svg" alt="Демо" width="105"></a> &nbsp;
+  <a href="#start"><img src="docs/readme/start.svg" alt="Запуск" width="112"></a>
+</p>
 
-**Антиспам для Telegram-групп: капча, стоп-слова с антимаскировкой, антифлуд, предупреждения, логи.**
+<p align="center"><strong>Антиспам для Telegram-групп: капча, стоп-слова с антимаскировкой, антифлуд, предупреждения, логи.</strong></p>
 
-[![tests](https://github.com/rnsnwk-afk/guard-antispam-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/guard-antispam-bot/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-
-</div>
-
-<p align="center"><a href="https://t.me/GroupGuardDemo1730bot"><img src="https://img.shields.io/badge/Живое_демо-@GroupGuardDemo1730bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+<p align="center"><sub>Python · aiogram 3 · Telegram Stars · SQLite · <a href="LICENSE">MIT</a></sub></p>
 
 <p align="center"><b>Попробовать:</b> <a href="https://t.me/GroupGuardDemo1730bot">@GroupGuardDemo1730bot</a>. Добавь бота админом в тестовую группу и зайди в неё со второго аккаунта: увидишь капчу.</p>
 
-## Как выглядит
+## <a><img src="docs/readme/castle.svg" width="35" alt="" align="absmiddle"></a>Как выглядит
 
 <p align="center"><img src="docs/chat.png" width="380" alt="чат с ботом"></p>
 
-## Описание
+## <a><img src="docs/readme/castle.svg" width="35" alt="" align="absmiddle"></a>Описание
 
 Бот-модератор на **aiogram 3**. Новичков проверяет капчей, удаляет ссылки, пересылки и спам с маскировкой, гасит флуд и выдаёт предупреждения с автоматическим наказанием. Настраивается кнопками в личке, логи и жалобы приходят админам.
 
@@ -56,7 +60,7 @@
 - Статистика за 7 дней: вступления, капча (пройдена, провалена, таймаут), удалённый спам, флуд, предупреждения, муты, баны, жалобы
 - Логи нарушений приходят в личку
 
-## Надёжность
+## <a><img src="docs/readme/shield.svg" width="35" alt="" align="absmiddle"></a>Надёжность
 - Одна капча выдаётся ровно один раз, даже если Telegram прислал и `chat_member`, и служебное сообщение о входе
 - Капча снимается атомарно (`pop_captcha`): кнопка, таймер и выход из чата не конфликтуют
 - Список админов кэшируется на 2 минуты и сбрасывается при смене прав
@@ -64,7 +68,9 @@
 - Переход группы в супергруппу (`migrate_to_chat_id`) переносит настройки
 - Ошибки Telegram API логируются, флуд-контроль обрабатывается повторами
 
-## Запуск
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Запуск
 
 ```bash
 pip install -r requirements.txt
@@ -74,7 +80,7 @@ python -m bot.main
 
 Добавь бота в группу админом с правами **«Удаление сообщений»** и **«Блокировка участников»** (кнопка «Добавить в группу» в боте сразу запрашивает нужные права).
 
-## Тесты
+## <a><img src="docs/readme/check.svg" width="35" alt="" align="absmiddle"></a>Тесты
 
 ```bash
 python -m unittest -v tests.test_guard   # 21 офлайн-тест: фильтры, капча, предупреждения, флуд
@@ -98,4 +104,8 @@ bot/
 
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-blue.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[![tests](https://github.com/rnsnwk-afk/guard-antispam-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/guard-antispam-bot/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
